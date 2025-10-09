@@ -14,14 +14,16 @@
         }
 
         :root {
-            --primary: #2d5f4d;
-            --primary-dark: #1e4034;
-            --accent: #8b6f47;
-            --text: #1a1a1a;
-            --text-light: #4a4a4a;
+            --primary: #1a4d3a;
+            --primary-dark: #0f2e23;
+            --accent: #8b5a2b;
+            --text: #000000;
+            --text-light: #2b2b2b;
             --bg: #ffffff;
-            --bg-alt: #f8f6f3;
-            --border: #d4cfc7;
+            --bg-alt: #f5f0e8;
+            --bg-accent: #e8dcc8;
+            --border: #8b7355;
+            --shadow: rgba(0, 0, 0, 0.1);
         }
 
         body {
@@ -49,10 +51,11 @@
 
         header {
             background-color: var(--bg);
-            border-bottom: 2px solid var(--border);
+            border-bottom: 3px solid var(--primary);
             position: sticky;
             top: 0;
             z-index: 50;
+            box-shadow: 0 2px 8px var(--shadow);
         }
 
         nav {
@@ -125,10 +128,11 @@
 
         h2 {
             font-size: 2rem;
-            color: var(--primary);
-            border-bottom: 3px solid var(--accent);
+            color: var(--primary-dark);
+            border-bottom: 4px solid var(--accent);
             padding-bottom: 0.5rem;
             margin-bottom: 2rem;
+            display: inline-block;
         }
 
         h3 {
@@ -142,10 +146,12 @@
         }
 
         .hero {
-            background: linear-gradient(135deg, var(--bg-alt) 0%, #e8e4dc 100%);
-            padding: 4rem 2rem;
-            border-radius: 8px;
+            background: linear-gradient(135deg, #d4c4a8 0%, #e8dcc8 50%, #f5f0e8 100%);
+            padding: 5rem 3rem;
+            border-radius: 12px;
             margin-bottom: 4rem;
+            border: 3px solid var(--accent);
+            box-shadow: 0 8px 24px var(--shadow);
         }
 
         .hero h1 {
@@ -203,16 +209,18 @@
         }
 
         .card {
-            background-color: var(--bg-alt);
+            background: linear-gradient(to bottom, #ffffff 0%, var(--bg-alt) 100%);
             padding: 2rem;
-            border-radius: 8px;
-            border: 2px solid var(--border);
-            transition: border-color 0.2s, transform 0.2s;
+            border-radius: 12px;
+            border: 3px solid var(--border);
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 12px var(--shadow);
         }
 
         .card:hover {
-            border-color: var(--accent);
-            transform: translateY(-4px);
+            border-color: var(--primary);
+            transform: translateY(-6px);
+            box-shadow: 0 8px 24px rgba(0, 0, 0, 0.15);
         }
 
         .card:focus-within {
@@ -243,17 +251,22 @@
         .schedule-table td {
             padding: 1rem;
             text-align: left;
-            border: 1px solid var(--border);
+            border: 2px solid var(--border);
         }
 
         .schedule-table th {
-            background-color: var(--primary);
+            background-color: var(--primary-dark);
             color: white;
             font-weight: 600;
+            padding: 1.25rem 1rem;
         }
 
         .schedule-table tr:nth-child(even) {
             background-color: var(--bg-alt);
+        }
+
+        .schedule-table tr:hover {
+            background-color: var(--bg-accent);
         }
 
         .schedule-table tr:focus-within {
@@ -262,11 +275,12 @@
         }
 
         .contact-box {
-            background-color: var(--bg-alt);
-            padding: 2rem;
-            border-radius: 8px;
-            border: 2px solid var(--border);
+            background: linear-gradient(to bottom right, var(--bg-alt) 0%, var(--bg-accent) 100%);
+            padding: 2.5rem;
+            border-radius: 12px;
+            border: 3px solid var(--accent);
             margin-top: 2rem;
+            box-shadow: 0 6px 20px var(--shadow);
         }
 
         .contact-box p {
@@ -276,10 +290,11 @@
 
         .privacy-content {
             background-color: var(--bg-alt);
-            padding: 2rem;
-            border-radius: 8px;
-            border-left: 4px solid var(--primary);
+            padding: 2.5rem;
+            border-radius: 12px;
+            border-left: 6px solid var(--primary);
             margin-top: 2rem;
+            box-shadow: 0 4px 16px var(--shadow);
         }
 
         .privacy-content h3 {
